@@ -1,15 +1,18 @@
 @use "../styles/variables";
 
-*{
+* {
   box-sizing: border-box;
   font-family: Vazirmatn, sans-serif;
-
 }
 
 html {
   direction: rtl;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
 html,
 body,
@@ -35,7 +38,6 @@ li {
   }
 } */
 
-
 .wrapper {
   width: 100%;
   max-width: 1440px;
@@ -51,9 +53,9 @@ li {
   }
 }
 
-.margin-y{
+.margin-y {
   margin: 1rem 0;
 }
-.margin-x{
-  margin: 0 .5rem;
+.margin-x {
+  margin: 0 0.5rem;
 }

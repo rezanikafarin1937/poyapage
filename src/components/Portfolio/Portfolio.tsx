@@ -7,21 +7,21 @@ const items = [
     image: "/images/portfolio/tizbin.png",
     title: "فروشگاه اینترنتی",
     description: "فروشگاه عینک تیزبین",
-    href: "",
+    href: "https://rezanikafarin1937.github.io/tizbin",
   },
   {
     imageAlt: "تصویر نمونه طراحی فروشگاه اینترنتی پوشانا",
     image: "/images/portfolio/poshana.png",
     title: "فروشگاه اینترنتی",
     description: "فروشگاه لباس و کفش پوشانا",
-    href: "",
+    href: "https://rezanikafarin1937.github.io",
   },
   {
     imageAlt: "تصویر نمونه طراحی پلتفرم کسب‌وکار تولید اوکی",
     image: "/images/portfolio/tolidok.png",
     title: "پلتفرم کسب‌وکار",
     description: "پلتفرم جامع معرفی و حمایت از کسب‌وکارها",
-    href: "",
+    href: "#",
   },
   // {image : "",title : "وب سایت شرکتی" ,description : "شرکت صنایع فلزی آریا", href : ""},
 ];
@@ -36,6 +36,7 @@ const Portfolio = () => {
           title={item.title}
           description={item.description}
           imageAlt={item.imageAlt}
+          href={item.href}
         />
       ))}
     </section>

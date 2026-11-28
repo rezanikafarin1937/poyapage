@@ -8,6 +8,11 @@ html {
   direction: rtl;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
 html,
 body,
 h1,
@@ -56,5 +61,5 @@ li {
 }
 
 .margin-x {
-  margin: 0 .5rem;
+  margin: 0 0.5rem;
 }
