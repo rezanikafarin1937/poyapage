@@ -21,7 +21,7 @@ const items = [
     image: "/images/portfolio/tolidok.png",
     title: "پلتفرم کسب‌وکار",
     description: "پلتفرم جامع معرفی و حمایت از کسب‌وکارها",
-    href: "#",
+    href: "project-coming-soon",
   },
   // {image : "",title : "وب سایت شرکتی" ,description : "شرکت صنایع فلزی آریا", href : ""},
 ];

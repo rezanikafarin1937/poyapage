@@ -2,7 +2,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import styles from "./portfolio.module.scss";
+import styles from "./projects.module.scss";
 
 const projects = [
   {
@@ -14,6 +14,7 @@ const projects = [
       "طراحی فروشگاه اینترنتی تخصصی عینک با دسته‌بندی محصولات، فیلترهای کاربردی و تجربه خرید ساده و جذاب.",
     image: "/images/portfolio/tizbin.png",
     technologies: ["React", "JavaScript", "SCSS"],
+    href : "https://rezanikafarin1937.github.io/tizbin",
   },
   {
     id: 2,
@@ -24,6 +25,7 @@ const projects = [
       "طراحی فروشگاه اینترنتی پوشاک و کفش با تمرکز بر نمایش محصولات، دسته‌بندی مناسب و تجربه کاربری روان.",
     image: "/images/portfolio/poshana.png",
     technologies: ["Next.js", "JavaScript", "Tailwind CSS", "SCSS"],
+    href : "https://rezanikafarin1937.github.io",
   },
   {
     id: 3,
@@ -34,6 +36,7 @@ const projects = [
       "ایده یک بستر جامع برای معرفی، ارتباط و حمایت از شرکت‌ها و واحدهای تولیدی و کسب‌وکارها.",
     image: "/images/portfolio/tolidok.png",
     technologies: ["React", "JavaScript", "SCSS"],
+    href : "project-coming-soon",
   },
 ];
 
@@ -147,7 +150,7 @@ export default function PortfolioClient() {
                 className={styles.projectCard}
                 key={project.id}
               >
-                <div className={styles.projectImage}>
+                <a className={styles.projectImage} href={project.href}>
                   <img
                     src={project.image}
                     alt={`تصویر نمونه‌کار ${project.title}`}
@@ -156,7 +159,7 @@ export default function PortfolioClient() {
                   <span className={styles.projectType}>
                     {project.type}
                   </span>
-                </div>
+                </a>
 
                 <div className={styles.projectContent}>
                   <div className={styles.projectMeta}>
@@ -207,7 +210,7 @@ export default function PortfolioClient() {
         <div className={styles.wrapper}>
           <div>
             <span className={styles.sectionLabel}>
-              LET'S WORK TOGETHER
+              LET S WORK TOGETHER
             </span>
 
             <h2>

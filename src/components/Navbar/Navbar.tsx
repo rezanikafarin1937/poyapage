@@ -7,7 +7,7 @@ import styles from "./navbar.module.scss"
 
 const navs = [
     {title : "صفحه اصلی",link : "/"},
-    {title : "نمونه کارها",link : "/portfolio"},
+    {title : "نمونه کارها",link : "/projects"},
     {title : "خدمات",link : "/services"},
     {title : "مقالات",link : "/articles"},
     {title : "درباره من",link : "/about"},
