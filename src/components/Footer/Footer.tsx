@@ -22,7 +22,7 @@ import Logo from "../Logo/Logo";
 
 const quickLinks = [
   { title: "صفحه اصلی", href: "/" },
-  { title: "نمونه کارها", href: "/portfolio" },
+  { title: "نمونه کارها", href: "/projects" },
   { title: "مقالات آموزشی", href: "/articles", highlight: true },
   { title: "درباره ما", href: "/about" },
   { title: "تماس با ما", href: "/contact" },

@@ -1,13 +1,21 @@
+"use client"
 import styles from "./header.module.scss";
 import Navbar from "@/components/Navbar/Navbar";
 import Logo from "@/components/Logo/Logo";
 import Button from "../Button/Button";
 import DownloadIcon from '../../icons/DownloadIcon';
+import { useRouter } from "next/navigation";
 
 const Header = () => {
+
+   const router = useRouter();
+
+  const handleClick = () => {
+    router.push("https://rezanikafarin1937.github.io/resume/");
+  }
   return (
     <header className={`wrapper ${styles.header}`}>
-        <Button variant="noColor">
+        <Button variant="noColor" onClick={handleClick}>
           <span className={styles.header__parentIcon}>
             <DownloadIcon width="18px" height="18px"/>
           </span>

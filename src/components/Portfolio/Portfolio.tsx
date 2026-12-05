@@ -17,13 +17,19 @@ const items = [
     href: "https://rezanikafarin1937.github.io",
   },
   {
-    imageAlt: "تصویر نمونه طراحی پلتفرم کسب‌وکار تولید اوکی",
-    image: "/images/portfolio/tolidok.png",
-    title: "پلتفرم کسب‌وکار",
-    description: "پلتفرم جامع معرفی و حمایت از کسب‌وکارها",
+    imageAlt: "تصویر نمونه طراحی سایت شرکتی",
+    image: "/images/portfolio/taj-sport.png",
+    title: "سایت شرکتی",
+    description: "شرکت تولید فوتبال دستی و میز پینگ پنگ ",
     href: "project-coming-soon",
   },
-  // {image : "",title : "وب سایت شرکتی" ,description : "شرکت صنایع فلزی آریا", href : ""},
+  // {
+  //   imageAlt: "تصویر نمونه طراحی پلتفرم کسب‌وکار تولید اوکی",
+  //   image: "/images/portfolio/tolidok.png",
+  //   title: "پلتفرم کسب‌وکار",
+  //   description: "پلتفرم جامع معرفی و حمایت از کسب‌وکارها",
+  //   href: "project-coming-soon",
+  // },
 ];
 
 const Portfolio = () => {
