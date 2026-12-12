@@ -2,6 +2,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import { publicPath } from "@/utils/publicPath";
 import styles from "./projects.module.scss";
 
 const projects = [
@@ -12,7 +13,7 @@ const projects = [
     type: "فروشگاه اینترنتی",
     description:
       "طراحی فروشگاه اینترنتی تخصصی عینک با دسته‌بندی محصولات، فیلترهای کاربردی و تجربه خرید ساده و جذاب.",
-    image: "/images/portfolio/tizbin.webp",
+    image: publicPath("/images/portfolio/tizbin.webp"),
     technologies: ["React", "JavaScript", "SCSS"],
     href : "https://rezanikafarin1937.github.io/tizbin",
   },
@@ -23,7 +24,7 @@ const projects = [
     type: "فروشگاه اینترنتی",
     description:
       "طراحی فروشگاه اینترنتی پوشاک و کفش با تمرکز بر نمایش محصولات، دسته‌بندی مناسب و تجربه کاربری روان.",
-    image: "/images/portfolio/poshana.webp",
+    image: publicPath("/images/portfolio/poshana.webp"),
     technologies: ["Next.js", "JavaScript", "Tailwind CSS", "SCSS"],
     href : "https://rezanikafarin1937.github.io",
   },
@@ -34,7 +35,7 @@ const projects = [
   type: "سایت شرکتی",
   description:
     "طراحی بستری حرفه‌ای برای معرفی برند، محصولات و توانمندی‌های تولیدی تاج اسپرت، تولیدکننده تجهیزات ورزشی تخصصی فوتبال‌دستی و تنیس روی میز.",
-  image: "/images/portfolio/taj-sport.webp",
+  image: publicPath("/images/portfolio/taj-sport.webp"),
   technologies: ["Next.js", "TypeScript", "SCSS"],
   href: "https://rezanikafarin1937.github.io/taj-sport",
 },
@@ -46,7 +47,7 @@ const projects = [
     type: "پلتفرم کسب‌وکار",
     description:
       "ایده یک بستر جامع برای معرفی، ارتباط و حمایت از شرکت‌ها و واحدهای تولیدی و کسب‌وکارها.",
-    image: "/images/portfolio/tolidok.webp",
+    image: publicPath("/images/portfolio/tolidok.webp"),
     technologies: ["React", "JavaScript", "SCSS"],
     href : "project-coming-soon",
   },
