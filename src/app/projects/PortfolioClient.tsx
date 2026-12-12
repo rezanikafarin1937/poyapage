@@ -12,7 +12,7 @@ const projects = [
     type: "فروشگاه اینترنتی",
     description:
       "طراحی فروشگاه اینترنتی تخصصی عینک با دسته‌بندی محصولات، فیلترهای کاربردی و تجربه خرید ساده و جذاب.",
-    image: "/images/portfolio/tizbin.png",
+    image: "/images/portfolio/tizbin.webp",
     technologies: ["React", "JavaScript", "SCSS"],
     href : "https://rezanikafarin1937.github.io/tizbin",
   },
@@ -23,24 +23,36 @@ const projects = [
     type: "فروشگاه اینترنتی",
     description:
       "طراحی فروشگاه اینترنتی پوشاک و کفش با تمرکز بر نمایش محصولات، دسته‌بندی مناسب و تجربه کاربری روان.",
-    image: "/images/portfolio/poshana.png",
+    image: "/images/portfolio/poshana.webp",
     technologies: ["Next.js", "JavaScript", "Tailwind CSS", "SCSS"],
     href : "https://rezanikafarin1937.github.io",
   },
+ {
+  id: 3,
+  title: "تاج اسپرت",
+  category: "شرکتی",
+  type: "سایت شرکتی",
+  description:
+    "طراحی بستری حرفه‌ای برای معرفی برند، محصولات و توانمندی‌های تولیدی تاج اسپرت، تولیدکننده تجهیزات ورزشی تخصصی فوتبال‌دستی و تنیس روی میز.",
+  image: "/images/portfolio/taj-sport.webp",
+  technologies: ["Next.js", "TypeScript", "SCSS"],
+  href: "https://rezanikafarin1937.github.io/taj-sport",
+},
+
   {
-    id: 3,
+    id: 4,
     title: "تولید اوکی",
     category: "پلتفرم",
     type: "پلتفرم کسب‌وکار",
     description:
       "ایده یک بستر جامع برای معرفی، ارتباط و حمایت از شرکت‌ها و واحدهای تولیدی و کسب‌وکارها.",
-    image: "/images/portfolio/tolidok.png",
+    image: "/images/portfolio/tolidok.webp",
     technologies: ["React", "JavaScript", "SCSS"],
     href : "project-coming-soon",
   },
 ];
 
-const filters = ["همه پروژه‌ها", "فروشگاهی", "پلتفرم"];
+const filters = ["همه پروژه‌ها", "فروشگاهی", "پلتفرم","شرکتی"];
 
 export default function PortfolioClient() {
   const [activeFilter, setActiveFilter] = useState("همه پروژه‌ها");

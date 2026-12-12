@@ -107,7 +107,7 @@ export default function AboutPage() {
             <div className={styles.profileQuote}>
               <div className={styles.experienceImage}>
                 <Image
-                  src="/images/about/reza.png"
+                  src="/images/about/reza.webp"
                   alt="تصویر جمعی همکاران رضا نیک‌آفرین در شرکت باسلام قم"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -148,7 +148,7 @@ export default function AboutPage() {
             <article className={styles.experienceCard}>
               <div className={styles.experienceImage}>
                 <Image
-                  src="/images/about/roshan-kavan.png"
+                  src="/images/about/roshan-kavan.webp"
                   alt="تجربه همکاری رضا نیک‌آفرین در شرکت روشن کاوان اراک"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -180,7 +180,7 @@ export default function AboutPage() {
             <article className={`${styles.experienceCard} ${styles.reverse}`}>
               <div className={styles.experienceImage}>
                 <Image
-                  src="/images/about/basalam.png"
+                  src="/images/about/basalam.webp"
                   alt="تصویر جمعی همکاران رضا نیک‌آفرین در شرکت باسلام قم"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"

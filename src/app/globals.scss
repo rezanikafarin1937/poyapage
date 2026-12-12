@@ -5,8 +5,25 @@
   font-family: Vazirmatn, sans-serif;
 }
 
+// html {
+//   direction: rtl;
+//   scroll-behavior: smooth;
+//   scrollbar-width: thin; // Firefox
+//   scrollbar-color: var(--color-text-muted) transparent;
+// }
+
 html {
   direction: rtl;
+  scroll-behavior: auto;
+  scroll-padding-top: 0;
+  scroll-margin-top: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-text-muted) transparent;
+}
+
+
+html:focus-within {
+  scroll-behavior: smooth;
 }
 
 a {

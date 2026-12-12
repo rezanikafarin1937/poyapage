@@ -4,28 +4,28 @@ import Card from "@/components/Card/Card";
 const items = [
   {
     imageAlt: "تصویر نمونه طراحی فروشگاه اینترنتی عینک تیزبین",
-    image: "/images/portfolio/tizbin.png",
+    image: "/images/portfolio/tizbin.webp",
     title: "فروشگاه اینترنتی",
     description: "فروشگاه عینک تیزبین",
     href: "https://rezanikafarin1937.github.io/tizbin",
   },
   {
     imageAlt: "تصویر نمونه طراحی فروشگاه اینترنتی پوشانا",
-    image: "/images/portfolio/poshana.png",
+    image: "/images/portfolio/poshana.webp",
     title: "فروشگاه اینترنتی",
     description: "فروشگاه لباس و کفش پوشانا",
     href: "https://rezanikafarin1937.github.io",
   },
   {
     imageAlt: "تصویر نمونه طراحی سایت شرکتی",
-    image: "/images/portfolio/taj-sport.png",
+    image: "/images/portfolio/taj-sport.webp",
     title: "سایت شرکتی",
     description: "شرکت تولید فوتبال دستی و میز پینگ پنگ ",
-    href: "project-coming-soon",
+    href: "https://rezanikafarin1937.github.io/taj-sport",
   },
   // {
   //   imageAlt: "تصویر نمونه طراحی پلتفرم کسب‌وکار تولید اوکی",
-  //   image: "/images/portfolio/tolidok.png",
+  //   image: "/images/portfolio/tolidok.webp",
   //   title: "پلتفرم کسب‌وکار",
   //   description: "پلتفرم جامع معرفی و حمایت از کسب‌وکارها",
   //   href: "project-coming-soon",

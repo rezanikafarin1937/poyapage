@@ -6,6 +6,15 @@
 
 html {
   direction: rtl;
+  scroll-behavior: auto;
+  scroll-padding-top: 0;
+  scroll-margin-top: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-text-muted) transparent;
+}
+
+html:focus-within {
+  scroll-behavior: smooth;
 }
 
 a {

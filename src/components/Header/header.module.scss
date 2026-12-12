@@ -1,3 +1,4 @@
+
 .header {
   background-color: var(--color-primary);
   color: var(--color-surface);
@@ -6,25 +7,95 @@
   align-items: center;
   padding: 1rem;
   position: sticky;
-  left: 0;
   top: 0;
-  z-index: 10;
+  left: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(16, 24, 32, 0.12);
 
-  @media (max-width: 425px) {
-    // padding: .7rem;
+  &__resume {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--color-accent);
+    border-radius: var(--border-radius);
+    color: var(--color-accent-light);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+
+    &:hover {
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border-color: var(--color-accent);
+
+      .header__parentIcon {
+        transform: translateY(2px);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-accent-light);
+      outline-offset: 4px;
+    }
   }
 
-  @media (min-width : 426px) and (max-width : 768px) {
-    padding: .5rem 1rem;
-  }
-
-  &__parentIcon{
+  &__parentIcon {
     width: 25px;
     height: 25px;
-    margin-left: .25rem;
     display: inline-flex;
     justify-content: center;
     align-items: center;
+    transition: transform 0.25s ease;
+  }
 
+  @media (max-width: 425px) {
+    padding: 0.75rem;
+    
+    &__resume {
+      padding: 0.5rem 0.65rem;
+      font-size: 0.75rem;
+    }
+  }
+
+  @media (min-width: 426px) and (max-width: 768px) {
+    padding: 0.75rem 1rem;
   }
 }
+
+
+
+
+
+// .header {
+//   background-color: var(--color-primary);
+//   color: var(--color-surface);
+//   display: flex;
+//   justify-content: space-between;
+//   align-items: center;
+//   padding: 1rem;
+//   position: sticky;
+//   left: 0;
+//   top: 0;
+//   z-index: 10;
+
+//   @media (max-width: 425px) {
+//     // padding: .7rem;
+//   }
+
+//   @media (min-width : 426px) and (max-width : 768px) {
+//     padding: .5rem 1rem;
+//   }
+
+//   &__parentIcon{
+//     width: 25px;
+//     height: 25px;
+//     margin-left: .25rem;
+//     display: inline-flex;
+//     justify-content: center;
+//     align-items: center;
+
+//   }
+// }
