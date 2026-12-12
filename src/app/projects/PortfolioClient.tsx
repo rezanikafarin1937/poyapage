@@ -49,7 +49,7 @@ const projects = [
       "ایده یک بستر جامع برای معرفی، ارتباط و حمایت از شرکت‌ها و واحدهای تولیدی و کسب‌وکارها.",
     image: publicPath("/images/portfolio/tolidok.webp"),
     technologies: ["React", "JavaScript", "SCSS"],
-    href : "project-coming-soon",
+    href : "/poyapage/project-coming-soon",
   },
 ];
 
