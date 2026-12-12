@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "مشاهده نمونه‌کارهای طراحی و توسعه وب‌سایت پویا پیج؛ شامل فروشگاه اینترنتی عینک تیزبین، فروشگاه پوشانا و پلتفرم کسب‌وکار تولید اوکی.",
 
   alternates: {
-    canonical: "/portfolio",
+    canonical: "/projects",
   },
 
   openGraph: {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description:
       "نمونه پروژه‌های طراحی فروشگاه اینترنتی و پلتفرم‌های تحت وب توسط پویا پیج.",
 
-    url: "/portfolio",
+    url: "/projects",
     type: "website",
   },
 };

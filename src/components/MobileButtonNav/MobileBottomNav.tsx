@@ -24,25 +24,25 @@ const navs = [
     key: "products",
     title: "نمونه‌کارها",
     icon: ProductsIcon,
-    link: "/portfolio",
+    link: "/projects/",
   },
   {
     key: "services",
     title: "خدمات",
     icon: ServicesIcon,
-    link: "/services",
+    link: "/services/",
   },
   {
     key: "about",
     title: "درباره من",
     icon: AboutIcon,
-    link: "/about",
+    link: "/about/",
   },
   {
     key: "contact",
     title: "تماس",
     icon: ContactIcon,
-    link: "/contact",
+    link: "/contact/",
   },
 ];
 
