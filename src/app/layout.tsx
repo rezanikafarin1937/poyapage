@@ -8,7 +8,8 @@ import "./globals.scss";
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://poyapage.ir"),
+  // metadataBase: new URL("https://poyapage.ir"),
+  metadataBase: new URL("https://rezanikafarin1937.github.io/poyapage/"),
 
   title: {
     default: "پویا پیج | طراحی و توسعه وب‌سایت حرفه‌ای",
