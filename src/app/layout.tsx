@@ -20,6 +20,11 @@ export const metadata: Metadata = {
 
   applicationName: "پویا پیج",
 
+  verification: {
+    google: "3Wo2OvzFow9ib7zjKqyDDJUDk579tbf4wvMUnEf9-D0",
+  },
+
+
   authors: [
     {
       name: "رضا نیک‌آفرین",
